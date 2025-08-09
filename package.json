@@ -1,0 +1,48 @@
+{
+  "name": "steam-idler",
+  "version": "2.1.0",
+  "description": "A smart, user-friendly Steam idling application with database backend, game search, and advanced Steam session management",
+  "main": "steam-idler.js",
+  "scripts": {
+    "start": "node steam-idler.js",
+    "setup": "node steam-idler.js --setup",
+    "help": "node steam-idler.js --help"
+  },
+  "keywords": [
+    "steam",
+    "idler",
+    "gaming",
+    "automation",
+    "nodejs",
+    "vps",
+    "smart",
+    "auto-detect",
+    "game-detection",
+    "database",
+    "sqlite",
+    "multi-account",
+    "proxy-support",
+    "steam-session"
+  ],
+  "author": "Steam Idler",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^8.2.6",
+    "qrcode": "^1.5.4",
+    "sqlite3": "^5.1.6",
+    "steam-session": "^1.9.0",
+    "steam-totp": "^2.1.2",
+    "steam-user": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/steam-idler.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/steam-idler/issues"
+  },
+  "homepage": "https://github.com/yourusername/steam-idler#readme"
+}
